@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "email": "1111111111",
+      "password": "111111111111"
+    },
+    {
+      "email": "skibiditoilet",
+      "password": "1234567890"
+    },
+    {
+      "email": "lalalalala",
+      "password": "zaq1@WSX2q"
+    },
+    {
+      "email": "4242354235235",
+      "password": "252526153de"
+    },
+    {
+      "email": "qwertyuiop",
+      "password": "qwertyuiop"
+    },
+    {
+      "email": "nnnnnnnnnn",
+      "password": "1234567890"
+    },
+    {
+      "email": "mnbvcxzasf",
+      "password": "jakdarek123"
+    },
+    {
+      "email": "wiktor.sawicki@gmail.com",
+      "password": "AlaMaKota1234"
+    },
+    {
+      "email": "jan.kum@lala.pl",
+      "password": "SiaraWojtek123"
+    },
+    {
+      "email": "adam@lala.pl",
+      "password": "zaq1@WSX12"
+    }
+  ]
+}
